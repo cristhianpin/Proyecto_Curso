@@ -8,6 +8,10 @@
   padding: 0;
 }
 
+body {
+  background: #f5f6fb;
+}
+
 .page-shell {
   min-height: 100vh;
   display: flex;
@@ -16,5 +20,6 @@
 
 .content {
   flex: 1;
-  padding: 20px;
+  min-height: 0;
+  padding: 0;
 }

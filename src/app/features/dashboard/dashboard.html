@@ -1,0 +1,35 @@
+<section class="dashboard">
+  <article class="welcome-card">
+    <div>
+      <p>CONTINÚA APRENDIENDO</p>
+      <h2>Desarrollo Web</h2>
+      <span>Lección 12: Diseño responsivo</span>
+      <button type="button" (click)="openCourse.emit(courses[0])">Continuar curso <b>→</b></button>
+    </div>
+    <div class="welcome-art" aria-hidden="true">
+      <div class="art-window"><span></span><span></span><span></span><div class="art-code">&lt;/&gt;</div></div>
+    </div>
+  </article>
+
+  <div class="section-heading">
+    <h2>Mis cursos</h2>
+    <button type="button" (click)="viewCourses.emit()">Ver todos</button>
+  </div>
+
+  <div class="course-grid">
+    @for (course of courses; track course.id) {
+      <article class="course-card" (click)="openCourse.emit(course)">
+        <div class="course-cover" [ngClass]="course.color">
+          <span class="course-icon">{{ course.icon === 'code' ? '&lt;/&gt;' : course.icon === 'design' ? '✦' : '◉' }}</span>
+          <span class="level">{{ course.level }}</span>
+        </div>
+        <div class="course-body">
+          <p>{{ course.category }}</p>
+          <h3>{{ course.title }}</h3>
+          <div class="course-meta"><span>◷ {{ course.duration }}</span><span>{{ course.lessons }} lecciones</span></div>
+          <div class="progress-row"><div class="progress"><span [style.width.%]="course.progress"></span></div><strong>{{ course.progress }}%</strong></div>
+        </div>
+      </article>
+    }
+  </div>
+</section>

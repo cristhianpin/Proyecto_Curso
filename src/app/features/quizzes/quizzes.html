@@ -1,0 +1,53 @@
+<section class="quiz-layout">
+  @if (selectedQuiz(); as quiz) {
+    <article class="quiz-card">
+      <button class="quiz-back" type="button" (click)="back()">← Todos los cuestionarios</button>
+      @if (!finished()) {
+        <div class="quiz-progress-header">
+          <span>Pregunta {{ currentQuestion() + 1 }} de {{ quiz.questions.length }}</span>
+          <strong>{{ ((currentQuestion() + 1) / quiz.questions.length * 100).toFixed(0) }}%</strong>
+        </div>
+        <div class="quiz-progress"><span [style.width.%]="((currentQuestion() + 1) / quiz.questions.length * 100)"></span></div>
+        <h2>{{ quiz.questions[currentQuestion()].question }}</h2>
+        <div class="answer-list">
+          @for (option of quiz.questions[currentQuestion()].options; track $index) {
+            <button type="button" [class.selected]="selectedAnswer() === $index" (click)="selectAnswer($index)">
+              <span class="answer-letter">{{ ['A', 'B', 'C', 'D'][$index] }}</span>
+              <span>{{ option }}</span><span class="radio"></span>
+            </button>
+          }
+        </div>
+        <button class="next-button" type="button" [disabled]="selectedAnswer() === null" (click)="next()">
+          {{ currentQuestion() === quiz.questions.length - 1 ? 'Finalizar' : 'Siguiente pregunta' }} <b>→</b>
+        </button>
+      } @else {
+        <div class="quiz-result">
+          <div class="result-mark">✓</div>
+          <p>Cuestionario completado</p>
+          <h2>{{ score() }} de {{ quiz.questions.length }} respuestas correctas</h2>
+          <span>{{ score() === quiz.questions.length ? '¡Excelente trabajo!' : 'Sigue practicando para mejorar.' }}</span>
+          <button type="button" (click)="restart()">Intentar de nuevo</button>
+        </div>
+      }
+    </article>
+  } @else {
+    <div class="quiz-selection">
+      <div class="quiz-selection-heading"><p>Selecciona un curso para comenzar</p><h2>Cuestionarios disponibles</h2></div>
+      <div class="quiz-course-grid">
+        @for (quiz of courseQuizzes; track quiz.courseId) {
+          @for (course of courses; track course.id) {
+            @if (quiz.courseId === course.id) {
+              <article class="quiz-course-card" (click)="selectQuiz(quiz)">
+                <div class="quiz-course-cover" [ngClass]="course.color"><span>{{ course.icon === 'code' ? '&lt;/&gt;' : course.icon === 'design' ? '✦' : '◉' }}</span></div>
+                <div class="quiz-course-body">
+                  <p>{{ course.category }}</p><h3>{{ quiz.title }}</h3><span>{{ quiz.description }}</span>
+                  <div><small>{{ quiz.questions.length }} preguntas</small><b>Comenzar →</b></div>
+                </div>
+              </article>
+            }
+          }
+        }
+      </div>
+    </div>
+  }
+</section>
