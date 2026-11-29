@@ -20,20 +20,14 @@
       </button>
     </nav>
 
-    <div class="sidebar-profile">
-      <div class="avatar">AM</div>
-      <div>
-        <strong>Ana Martínez</strong>
-        <small>Estudiante</small>
-      </div>
-    </div>
+ 
   </aside>
 
   <main class="main-panel">
     <header class="panel-header">
       <div>
         <p class="eyebrow">{{ activeView() === 'inicio' ? 'Panel principal' : activeView() === 'cursos' ? 'Biblioteca' : 'Evaluación' }}</p>
-        <h1>{{ activeView() === 'inicio' ? '¡Hola, Ana!' : activeView() === 'cursos' ? 'Mis cursos' : 'Cuestionario' }}</h1>
+        <h1>{{ activeView() === 'inicio' ? '' : activeView() === 'cursos' ? 'Mis cursos' : 'Cuestionario' }}</h1>
       </div>
       <div class="header-actions">
         <button class="icon-button" type="button" aria-label="Buscar">⌕</button>
