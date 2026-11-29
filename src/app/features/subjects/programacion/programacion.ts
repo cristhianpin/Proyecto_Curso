@@ -8,8 +8,6 @@ export const PROGRAMACION: Course = {
   title: 'Programación',
   category: 'Asignatura',
   level: 'Inicial',
-  duration: '16 h',
-  lessons: 20,
   color: 'violet',
   icon: 'code',
   description: 'Aprende fundamentos de programación, algoritmos, variables y estructuras de control.',

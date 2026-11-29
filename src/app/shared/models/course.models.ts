@@ -4,8 +4,6 @@ export interface Course {
   title: string;
   category: string;
   level: string;
-  duration: string;
-  lessons: number;
   color: string;
   icon: string;
   description: string;

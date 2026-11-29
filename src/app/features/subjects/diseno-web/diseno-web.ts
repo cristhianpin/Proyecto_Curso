@@ -8,8 +8,6 @@ export const DISENO_WEB: Course = {
   title: 'Diseño web',
   category: 'Asignatura',
   level: 'Inicial',
-  duration: '14 h',
-  lessons: 18,
   color: 'violet',
   icon: 'web',
   description: 'Aprende a estructurar y diseñar páginas web accesibles y adaptables.',

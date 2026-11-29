@@ -26,6 +26,32 @@
           <p>Cuestionario completado</p>
           <h2>{{ score() }} de {{ quiz.questions.length }} respuestas correctas</h2>
           <span>{{ score() === quiz.questions.length ? '¡Excelente trabajo!' : 'Sigue practicando para mejorar.' }}</span>
+          <div class="answer-review">
+            @for (question of quiz.questions; track $index) {
+              <article
+                class="review-item"
+                [class.correct]="answers()[$index] === question.answer"
+                [class.incorrect]="answers()[$index] !== question.answer">
+                <div class="review-heading">
+                  <strong>Pregunta {{ $index + 1 }}</strong>
+                  <span class="review-status">
+                    {{ answers()[$index] === question.answer ? 'Correcta' : 'Incorrecta' }}
+                  </span>
+                </div>
+                <p>{{ question.question }}</p>
+                <div class="review-answer">
+                  <span>Tu respuesta:</span>
+                  <strong>{{ question.options[answers()[$index]] }}</strong>
+                </div>
+                @if (answers()[$index] !== question.answer) {
+                  <div class="review-answer correct-answer">
+                    <span>Respuesta correcta:</span>
+                    <strong>{{ question.options[question.answer] }}</strong>
+                  </div>
+                }
+              </article>
+            }
+          </div>
           <button type="button" (click)="restart()">Intentar de nuevo</button>
         </div>
       }

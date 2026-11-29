@@ -3,7 +3,7 @@
     <div>
       <p>CONTINÚA APRENDIENDO</p>
       <h2>Programación</h2>
-      <span>Comienza con los fundamentos de programación</span>
+      <span>Comienza con los fundamentos de programación --> </span>
       <button type="button" (click)="openCourse.emit(courses[0])">Continuar curso <b>→</b></button>
     </div>
     <div class="welcome-art" aria-hidden="true">
@@ -26,7 +26,6 @@
         <div class="course-body">
           <p>{{ course.category }}</p>
           <h3>{{ course.title }}</h3>
-          <div class="course-meta"><span>◷ {{ course.duration }}</span><span>{{ course.lessons }} lecciones</span></div>
         </div>
       </article>
     }

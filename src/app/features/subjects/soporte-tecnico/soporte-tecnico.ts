@@ -8,8 +8,6 @@ export const SOPORTE_TECNICO: Course = {
   title: 'Soporte técnico',
   category: 'Asignatura',
   level: 'Inicial',
-  duration: '12 h',
-  lessons: 16,
   color: 'orange',
   icon: 'support',
   description: 'Desarrolla habilidades para diagnosticar problemas y brindar soporte a usuarios y equipos.',

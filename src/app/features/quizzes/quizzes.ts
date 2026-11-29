@@ -15,6 +15,7 @@ export class Quizzes {
   protected readonly selectedQuiz = signal<CourseQuiz | null>(null);
   protected readonly currentQuestion = signal(0);
   protected readonly selectedAnswer = signal<number | null>(null);
+  protected readonly answers = signal<number[]>([]);
   protected readonly score = signal(0);
   protected readonly finished = signal(false);
 
@@ -34,8 +35,12 @@ export class Quizzes {
 
   protected next(): void {
     const quiz = this.selectedQuiz();
-    if (!quiz || this.selectedAnswer() === null) return;
-    if (this.selectedAnswer() === quiz.questions[this.currentQuestion()].answer) this.score.update((value) => value + 1);
+    const answer = this.selectedAnswer();
+    if (!quiz || answer === null) return;
+
+    this.answers.update((answers) => [...answers, answer]);
+    if (answer === quiz.questions[this.currentQuestion()].answer) this.score.update((value) => value + 1);
+
     if (this.currentQuestion() === quiz.questions.length - 1) this.finished.set(true);
     else {
       this.currentQuestion.update((value) => value + 1);
@@ -46,6 +51,7 @@ export class Quizzes {
   protected restart(): void {
     this.currentQuestion.set(0);
     this.selectedAnswer.set(null);
+    this.answers.set([]);
     this.score.set(0);
     this.finished.set(false);
   }

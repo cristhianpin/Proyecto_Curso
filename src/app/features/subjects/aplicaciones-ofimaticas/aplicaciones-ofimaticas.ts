@@ -8,8 +8,6 @@ export const APLICACIONES_OFIMATICAS: Course = {
   title: 'Aplicaciones ofimáticas',
   category: 'Asignatura',
   level: 'Inicial',
-  duration: '10 h',
-  lessons: 15,
   color: 'orange',
   icon: 'office',
   description: 'Utiliza herramientas ofimáticas para crear documentos, hojas de cálculo y presentaciones.',

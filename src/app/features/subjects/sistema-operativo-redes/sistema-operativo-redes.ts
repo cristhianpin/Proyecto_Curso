@@ -8,8 +8,6 @@ export const SISTEMA_OPERATIVO_REDES: Course = {
   title: 'Sistema operativo y redes',
   category: 'Asignatura',
   level: 'Inicial',
-  duration: '14 h',
-  lessons: 18,
   color: 'green',
   icon: 'network',
   description: 'Conoce los sistemas operativos, las redes, sus componentes y su configuración básica.',

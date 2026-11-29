@@ -1,7 +1,6 @@
 <section class="catalog">
   <div class="catalog-toolbar">
     <div class="search-box">⌕ <input type="text" placeholder="Buscar un curso..." aria-label="Buscar curso"></div>
-    <button type="button" class="filter-button">Filtrar ≡</button>
   </div>
   <div class="course-grid">
     @for (course of courses; track course.id) {
@@ -12,7 +11,6 @@
         </div>
         <div class="course-body">
           <p>{{ course.category }}</p><h3>{{ course.title }}</h3>
-          <div class="course-meta"><span>◷ {{ course.duration }}</span><span>{{ course.lessons }} lecciones</span></div>
         </div>
       </article>
     }
