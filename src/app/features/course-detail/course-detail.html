@@ -1,0 +1,56 @@
+<div class="subject-page">
+  <header class="subject-header">
+    <a class="brand" routerLink="/" aria-label="Volver al inicio">
+      <span class="brand-mark">C</span>
+      <span>Clase<span>Nova</span></span>
+    </a>
+    <button class="back-button" type="button" (click)="backToCourses()">← Volver a mis asignaturas</button>
+  </header>
+
+  <main class="subject-content">
+      <p class="breadcrumb">Mis asignaturas <span>/</span> {{ subject.title }}</p>
+
+      <section class="subject-hero" [ngClass]="subject.color">
+        <div class="hero-copy">
+          <span class="subject-label">ASIGNATURA · NIVEL {{ subject.level | uppercase }}</span>
+          <h1>{{ subject.title }}</h1>
+          <p>{{ subject.description }}</p>
+        </div>
+        <div class="subject-symbol" aria-hidden="true">
+          {{ subject.icon === 'code' || subject.icon === 'web' ? '&lt;/&gt;' : subject.icon === 'support' ? '⚙' : subject.icon === 'network' ? '⌁' : '▤' }}
+        </div>
+      </section>
+
+      <section class="subject-stats" aria-label="Información de la asignatura">
+        <article><span>Duración estimada</span><strong>{{ subject.duration }}</strong></article>
+        <article><span>Lecciones</span><strong>{{ subject.lessons }}</strong></article>
+      </section>
+
+      <section class="subject-sections">
+        <article class="information-card">
+          <div class="section-title">
+            <span class="section-icon">✦</span>
+            <div><p>OBJETIVOS</p><h2>¿Qué aprenderás?</h2></div>
+          </div>
+          <ul class="objective-list">
+            @for (objective of subject.objectives; track objective) {
+              <li><span>✓</span>{{ objective }}</li>
+            }
+          </ul>
+        </article>
+
+        <article class="information-card">
+          <div class="section-title">
+            <span class="section-icon">▤</span>
+            <div><p>PLAN DE ESTUDIO</p><h2>Contenido de la asignatura</h2></div>
+          </div>
+          <ol class="topic-list">
+            @for (topic of subject.topics; track $index) {
+              <li><span>{{ ($index + 1).toString().padStart(2, '0') }}</span>{{ topic }}</li>
+            }
+          </ol>
+        </article>
+      </section>
+
+  </main>
+</div>

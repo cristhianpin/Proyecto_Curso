@@ -1,7 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { Component, signal } from '@angular/core';
 import { CourseQuiz } from '../../shared/models/course.models';
-import { COURSE_QUIZZES, COURSES } from '../../shared/data/learning-data';
+import { COURSE_QUIZZES, COURSES } from '../subjects/subject-registry';
 
 @Component({
   selector: 'app-quizzes',

@@ -1,7 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { Component, EventEmitter, Output } from '@angular/core';
 import { Course } from '../../shared/models/course.models';
-import { COURSES } from '../../shared/data/learning-data';
+import { COURSES } from '../subjects/subject-registry';
 
 @Component({
   selector: 'app-dashboard',

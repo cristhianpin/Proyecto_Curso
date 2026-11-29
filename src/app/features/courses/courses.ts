@@ -1,7 +1,8 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Output, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 import { Course } from '../../shared/models/course.models';
-import { COURSES } from '../../shared/data/learning-data';
+import { COURSES } from '../subjects/subject-registry';
 
 @Component({
   selector: 'app-courses',
@@ -10,15 +11,11 @@ import { COURSES } from '../../shared/data/learning-data';
   styleUrl: './courses.css',
 })
 export class Courses {
-  @Output() continueLearning = new EventEmitter<void>();
   protected readonly courses = COURSES;
-  protected readonly selectedCourse = signal<Course | null>(null);
+
+  constructor(private readonly router: Router) {}
 
   protected openCourse(course: Course): void {
-    this.selectedCourse.set(course);
-  }
-
-  protected closeCourse(): void {
-    this.selectedCourse.set(null);
+    void this.router.navigate(['/asignaturas', course.slug]);
   }
 }

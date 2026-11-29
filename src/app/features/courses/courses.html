@@ -5,7 +5,7 @@
   </div>
   <div class="course-grid">
     @for (course of courses; track course.id) {
-      <article class="course-card" (click)="openCourse(course)">
+      <article class="course-card" tabindex="0" role="link" [attr.aria-label]="'Ver asignatura ' + course.title" (click)="openCourse(course)" (keydown.enter)="openCourse(course)">
         <div class="course-cover" [ngClass]="course.color">
           <span class="course-icon">{{ course.icon === 'code' ? '&lt;/&gt;' : course.icon === 'design' ? '✦' : '◉' }}</span>
           <span class="level">{{ course.level }}</span>
@@ -13,24 +13,8 @@
         <div class="course-body">
           <p>{{ course.category }}</p><h3>{{ course.title }}</h3>
           <div class="course-meta"><span>◷ {{ course.duration }}</span><span>{{ course.lessons }} lecciones</span></div>
-          <div class="progress-row"><div class="progress"><span [style.width.%]="course.progress"></span></div><strong>{{ course.progress }}%</strong></div>
         </div>
       </article>
     }
   </div>
 </section>
-
-@if (selectedCourse(); as course) {
-  <div class="modal-backdrop" (click)="closeCourse()">
-    <article class="course-modal" (click)="$event.stopPropagation()">
-      <button class="modal-close" type="button" (click)="closeCourse()" aria-label="Cerrar">×</button>
-      <div class="modal-cover" [ngClass]="course.color"><span>{{ course.icon === 'code' ? '&lt;/&gt;' : course.icon === 'design' ? '✦' : '◉' }}</span></div>
-      <p>{{ course.category }} · {{ course.level }}</p><h2>{{ course.title }}</h2>
-      <span class="modal-description">{{ course.description }}</span>
-      <div class="modal-meta">
-        <span><b>{{ course.duration }}</b> Duración</span><span><b>{{ course.lessons }}</b> Lecciones</span><span><b>{{ course.progress }}%</b> Progreso</span>
-      </div>
-      <button class="continue-button" type="button" (click)="continueLearning.emit(); closeCourse()">Continuar aprendizaje</button>
-    </article>
-  </div>
-}

@@ -36,10 +36,10 @@
     </header>
 
     @if (activeView() === 'inicio') {
-      <app-dashboard (openCourse)="setView('cursos')" (viewCourses)="setView('cursos')"></app-dashboard>
+      <app-dashboard (openCourse)="openCourse($event)" (viewCourses)="setView('cursos')"></app-dashboard>
     }
     @if (activeView() === 'cursos') {
-      <app-courses (continueLearning)="setView('cursos')"></app-courses>
+      <app-courses></app-courses>
     }
     @if (activeView() === 'cuestionario') {
       <app-quizzes></app-quizzes>

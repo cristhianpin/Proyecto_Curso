@@ -1,14 +1,16 @@
 export interface Course {
   id: number;
+  slug: string;
   title: string;
   category: string;
   level: string;
   duration: string;
   lessons: number;
-  progress: number;
   color: string;
   icon: string;
   description: string;
+  topics: string[];
+  objectives: string[];
 }
 
 export interface Question {
