@@ -40,6 +40,13 @@ export const DISENO_WEB_QUIZ: CourseQuiz = {
     { question: '¿Qué propiedad CSS cambia el color de fondo de un elemento?', options: ['background-color', 'font-size', 'text-align', 'border-radius'], answer: 0 },
     { question: '¿Para qué se utilizan las reglas responsive?', options: ['Adaptar estilos a diferentes dispositivos y dimensiones', 'Enviar correos automáticamente', 'Crear bases de datos', 'Comprimir el código HTML'], answer: 0 },
     { question: '¿Qué buena práctica mejora la accesibilidad web?', options: ['Usar etiquetas semánticas y texto alternativo adecuado', 'Eliminar todos los títulos', 'Usar solo colores claros', 'Ocultar el foco del teclado'], answer: 0 },
+    { question: '¿Qué etiqueta HTML representa el contenido principal de una página?', options: ['main', 'head', 'meta', 'br'], answer: 0 },
+    { question: '¿Qué etiqueta permite mostrar una imagen?', options: ['img', 'section', 'label', 'form'], answer: 0 },
+    { question: '¿Qué elemento HTML crea una lista desordenada?', options: ['ul', 'ol', 'table', 'div'], answer: 0 },
+    { question: '¿Qué elemento permite crear un campo de texto en un formulario?', options: ['input', 'article', 'header', 'footer'], answer: 0 },
+    { question: '¿Qué modelo CSS controla relleno, borde y margen de un elemento?', options: ['Modelo de caja', 'Modelo de red', 'Modelo de datos', 'Modelo de servidor'], answer: 0 },
+    { question: '¿Qué sistema CSS organiza elementos en filas y columnas bidimensionales?', options: ['CSS Grid', 'Pseudocódigo', 'HTML semántico', 'DNS'], answer: 0 },
+    { question: '¿Qué propiedad se utiliza para aplicar espacio entre elementos en Flexbox?', options: ['gap', 'alt', 'href', 'lang'], answer: 0 },
   ],
 };
 

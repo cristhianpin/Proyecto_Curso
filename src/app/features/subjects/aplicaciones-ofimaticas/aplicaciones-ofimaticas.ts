@@ -42,6 +42,11 @@ export const APLICACIONES_OFIMATICAS_QUIZ: CourseQuiz = {
     { question: '¿Cuál es una ventaja de las aplicaciones ofimáticas locales?', options: ['Pueden utilizarse sin conexión después de estar instaladas', 'Siempre requieren Internet para abrir cualquier archivo', 'No permiten guardar información', 'Solo funcionan en teléfonos'], answer: 0 },
     { question: '¿Qué aplicación sirve para crear una hoja de cálculo en línea?', options: ['Google Sheets', 'Google Maps', 'WordPad', 'Navegador'], answer: 0 },
     { question: '¿Qué práctica ayuda a proteger documentos compartidos?', options: ['Configurar permisos y mantener contraseñas seguras', 'Compartir la contraseña con todos', 'Publicar archivos privados', 'Desactivar la autenticación'], answer: 0 },
+    { question: '¿Qué aplicación permite crear bases de datos locales?', options: ['Microsoft Access', 'Microsoft Paint', 'Windows Media Player', 'Navegador'], answer: 0 },
+    { question: '¿Qué aplicación se utiliza normalmente para enviar y recibir correo electrónico?', options: ['Outlook o Gmail', 'Excel', 'PowerPoint', 'Notepad'], answer: 0 },
+    { question: '¿Qué aplicación permite almacenar archivos y acceder a ellos desde diferentes dispositivos?', options: ['Google Drive o OneDrive', 'MemTest86', 'CPU-Z', 'HWMonitor'], answer: 0 },
+    { question: '¿Qué tipo de aplicación permite crear carteles e imágenes visuales?', options: ['Aplicación de diseño gráfico', 'Hoja de cálculo', 'Antivirus', 'Sistema operativo'], answer: 0 },
+    { question: '¿Qué permite la colaboración simultánea en documentos en línea?', options: ['Que varias personas trabajen y revisen el mismo archivo', 'Que el archivo se borre al abrirse', 'Que solo una persona pueda ver el documento', 'Que no se puedan guardar cambios'], answer: 0 },
   ],
 };
 

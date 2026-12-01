@@ -39,6 +39,13 @@ export const PROGRAMACION_QUIZ: CourseQuiz = {
     { question: '¿Qué es una función en programación?', options: ['Un bloque reutilizable que realiza una tarea específica', 'Una falla de hardware', 'Un tipo de red inalámbrica', 'Una diapositiva'], answer: 0 },
     { question: '¿Cuál es el propósito principal de la depuración?', options: ['Encontrar y corregir errores en un programa', 'Aumentar el tamaño de los archivos', 'Instalar impresoras', 'Cambiar el fondo de pantalla'], answer: 0 },
     { question: '¿Qué operador permite comparar si dos valores son iguales?', options: ['Operador de igualdad', 'Operador de impresión', 'Operador de red', 'Operador de formato'], answer: 0 },
+    { question: '¿Qué técnica divide un problema grande en partes pequeñas?', options: ['Descomposición', 'Compresión', 'Instalación', 'Publicación'], answer: 0 },
+    { question: '¿Qué tipo de dato representa valores verdaderos o falsos?', options: ['Booleano', 'Entero', 'Cadena', 'Imagen'], answer: 0 },
+    { question: '¿Qué operador lógico une dos condiciones que deben cumplirse?', options: ['Y lógico', 'Igual a', 'Mayor que', 'Asignación'], answer: 0 },
+    { question: '¿Qué ciclo suele utilizarse cuando se conoce la cantidad de repeticiones?', options: ['Para', 'Mientras', 'Switch', 'Función'], answer: 0 },
+    { question: '¿Qué representa una constante?', options: ['Un valor que no debería cambiar durante la ejecución', 'Una variable sin nombre', 'Un conjunto de instrucciones vacías', 'Una falla de sintaxis'], answer: 0 },
+    { question: '¿Qué error ocurre cuando el programa se ejecuta pero entrega un resultado incorrecto?', options: ['Error lógico', 'Error de hardware', 'Error de red', 'Error de impresión'], answer: 0 },
+    { question: '¿Qué parte de una función permite comunicar información hacia ella?', options: ['Los parámetros', 'La memoria RAM', 'El disco duro', 'La pantalla'], answer: 0 },
   ],
 };
 

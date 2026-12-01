@@ -32,9 +32,17 @@ export class Quizzes {
   }
 
   private shuffleQuizAnswers(quiz: CourseQuiz): CourseQuiz {
+    const selectedQuestions = [...quiz.questions];
+
+    for (let index = selectedQuestions.length - 1; index > 0; index--) {
+      const randomIndex = Math.floor(Math.random() * (index + 1));
+      [selectedQuestions[index], selectedQuestions[randomIndex]] =
+        [selectedQuestions[randomIndex], selectedQuestions[index]];
+    }
+
     return {
       ...quiz,
-      questions: quiz.questions.map((question) => {
+      questions: selectedQuestions.slice(0, 15).map((question) => {
         const shuffled = question.options.map((option, index) => ({
           option,
           isCorrect: index === question.answer,
