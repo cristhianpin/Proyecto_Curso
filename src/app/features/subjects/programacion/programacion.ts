@@ -10,19 +10,35 @@ export const PROGRAMACION: Course = {
   level: 'Inicial',
   color: 'violet',
   icon: 'code',
-  description: 'Aprende fundamentos de programación, algoritmos, variables y estructuras de control.',
-  topics: ['Algoritmos y lógica', 'Variables y tipos de datos', 'Condicionales y ciclos', 'Funciones y depuración'],
-  objectives: ['Diseñar soluciones paso a paso', 'Escribir programas sencillos', 'Identificar y corregir errores básicos'],
+  description: 'Desarrolla el razonamiento lógico y aprende a resolver problemas mediante algoritmos y estructuras básicas de programación.',
+  topics: [
+    'Fundamentos del pensamiento computacional',
+    'Algoritmos y pseudocódigo',
+    'Variables, constantes y tipos de datos',
+    'Condicionales, ciclos y operadores',
+    'Funciones y organización del código',
+    'Prueba y depuración de programas',
+  ],
+  objectives: [
+    'Analizar un problema y representar su solución mediante un algoritmo.',
+    'Utilizar variables, estructuras condicionales y ciclos correctamente.',
+    'Organizar instrucciones en funciones y reconocer errores básicos de programación.',
+  ],
 };
 
 export const PROGRAMACION_QUIZ: CourseQuiz = {
   courseId: PROGRAMACION.id,
   title: PROGRAMACION.title,
-  description: 'Evalúa tus conocimientos de algoritmos y fundamentos de programación.',
+  description: 'Evalúa algoritmos, variables, estructuras de control y fundamentos de programación.',
   questions: [
-    { question: '¿Qué es un algoritmo?', options: ['Una secuencia de pasos para resolver un problema', 'Un tipo de monitor', 'Un sistema operativo', 'Un lenguaje de marcado'], answer: 0 },
-    { question: '¿Qué estructura permite ejecutar instrucciones según una condición?', options: ['Condicional', 'Comentario', 'Variable', 'Cadena'], answer: 0 },
-    { question: '¿Para qué se utiliza una variable?', options: ['Guardar un valor', 'Apagar el equipo', 'Conectar una red', 'Diseñar una página'], answer: 0 },
+    { question: '¿Qué es un algoritmo?', options: ['Una secuencia ordenada de pasos para resolver un problema', 'Un componente físico del computador', 'Una imagen almacenada en el disco', 'Un cable de red'], answer: 0 },
+    { question: '¿Para qué se utiliza una variable?', options: ['Almacenar un dato que puede cambiar durante la ejecución', 'Crear una conexión a Internet', 'Apagar permanentemente el equipo', 'Representar únicamente imágenes'], answer: 0 },
+    { question: '¿Qué estructura permite tomar una decisión según una condición?', options: ['Condicional', 'Papelera', 'Dirección IP', 'Hoja de cálculo'], answer: 0 },
+    { question: '¿Qué estructura se utiliza para repetir instrucciones varias veces?', options: ['Ciclo o bucle', 'Punto de restauración', 'Sistema operativo', 'Proyector'], answer: 0 },
+    { question: '¿Qué representa el pseudocódigo?', options: ['Una descripción lógica de un algoritmo antes de implementarlo', 'El ensamblaje físico de una computadora', 'Una tabla de direcciones IP', 'Un archivo comprimido'], answer: 0 },
+    { question: '¿Qué es una función en programación?', options: ['Un bloque reutilizable que realiza una tarea específica', 'Una falla de hardware', 'Un tipo de red inalámbrica', 'Una diapositiva'], answer: 0 },
+    { question: '¿Cuál es el propósito principal de la depuración?', options: ['Encontrar y corregir errores en un programa', 'Aumentar el tamaño de los archivos', 'Instalar impresoras', 'Cambiar el fondo de pantalla'], answer: 0 },
+    { question: '¿Qué operador permite comparar si dos valores son iguales?', options: ['Operador de igualdad', 'Operador de impresión', 'Operador de red', 'Operador de formato'], answer: 0 },
   ],
 };
 

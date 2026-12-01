@@ -10,19 +10,38 @@ export const SOPORTE_TECNICO: Course = {
   level: 'Inicial',
   color: 'orange',
   icon: 'support',
-  description: 'Desarrolla habilidades para diagnosticar problemas y brindar soporte a usuarios y equipos.',
-  topics: ['Componentes de hardware', 'Mantenimiento preventivo', 'Diagnóstico de fallas', 'Atención y documentación de incidentes'],
-  objectives: ['Identificar problemas comunes en equipos', 'Aplicar procedimientos seguros de mantenimiento', 'Orientar a usuarios con claridad'],
+  description: 'Aprende a diagnosticar, prevenir y resolver problemas de hardware, software y redes mientras brinda asistencia segura a los usuarios.',
+  topics: [
+    'Conceptos y tipos de soporte técnico',
+    'Componentes de hardware y herramientas de diagnóstico',
+    'Mantenimiento preventivo y correctivo',
+    'Diagnóstico de fallas y documentación de incidentes',
+    'Instalación y actualización de software',
+    'Seguridad informática y atención al usuario',
+  ],
+  objectives: [
+    'Reconocer componentes físicos y herramientas utilizadas en el soporte técnico.',
+    'Diferenciar mantenimiento preventivo, correctivo, presencial y remoto.',
+    'Aplicar un procedimiento básico de diagnóstico y documentar la solución.',
+    'Brindar orientación segura al usuario y proteger los equipos e información.',
+  ],
 };
 
 export const SOPORTE_TECNICO_QUIZ: CourseQuiz = {
   courseId: SOPORTE_TECNICO.id,
   title: SOPORTE_TECNICO.title,
-  description: 'Comprueba tus conocimientos de diagnóstico y atención técnica.',
+  description: 'Comprueba tus conocimientos de hardware, software, mantenimiento, diagnóstico y atención al usuario.',
   questions: [
-    { question: '¿Cuál es un primer paso recomendado al atender una falla?', options: ['Identificar y recopilar información del problema', 'Reemplazar todos los componentes', 'Formatear el equipo', 'Ignorar los mensajes de error'], answer: 0 },
-    { question: '¿Qué herramienta ayuda a identificar componentes de hardware?', options: ['Administrador de dispositivos', 'Procesador de texto', 'Navegador web', 'Papelera de reciclaje'], answer: 0 },
-    { question: '¿Qué se debe hacer antes de intervenir un equipo?', options: ['Seguir medidas de seguridad y respaldar datos si aplica', 'Desconectar la pantalla únicamente', 'Eliminar los archivos del usuario', 'Desactivar toda protección'], answer: 0 },
+    { question: '¿Cuál es el objetivo principal del soporte técnico?', options: ['Mantener y restablecer el funcionamiento de recursos tecnológicos', 'Cambiar constantemente los equipos', 'Eliminar toda la información del usuario', 'Instalar únicamente juegos'], answer: 0 },
+    { question: '¿Qué permite conocer el estado de los discos duros o unidades SSD?', options: ['CrystalDiskInfo', 'Microsoft Word', 'Paint', 'Google Maps'], answer: 0 },
+    { question: '¿Qué herramienta física reduce el daño por electricidad estática?', options: ['Pulsera antiestática', 'Calculadora', 'Altavoz', 'Micrófono'], answer: 0 },
+    { question: '¿Qué tipo de mantenimiento busca prevenir fallas antes de que ocurran?', options: ['Preventivo', 'Correctivo', 'Remoto', 'Telefónico'], answer: 0 },
+    { question: '¿Qué mantenimiento se aplica después de que un equipo presenta una falla?', options: ['Correctivo', 'Preventivo', 'Predictivo', 'De respaldo'], answer: 0 },
+    { question: '¿Cuál es un ejemplo de soporte técnico remoto?', options: ['Resolver una incidencia mediante acceso a distancia', 'Sustituir una fuente física en el taller', 'Limpiar una impresora manualmente', 'Cambiar el teclado sin comunicación'], answer: 0 },
+    { question: '¿Qué herramienta permite probar si existen errores en la memoria RAM?', options: ['MemTest86', 'Gmail', 'PowerPoint', 'Canva'], answer: 0 },
+    { question: '¿Qué debe realizarse antes de intervenir un equipo y acceder a datos importantes?', options: ['Aplicar seguridad y confirmar si existe respaldo', 'Formatear todas las unidades', 'Eliminar los usuarios', 'Desactivar el antivirus'], answer: 0 },
+    { question: '¿Cuál es una medida principal de seguridad informática?', options: ['Usar protección contra malware y controlar accesos', 'Compartir todas las contraseñas', 'Desactivar las actualizaciones', 'Conectar equipos desconocidos sin revisar'], answer: 0 },
+    { question: '¿Por qué es importante documentar un incidente técnico?', options: ['Para registrar el diagnóstico, las acciones y la solución', 'Para duplicar los problemas', 'Para eliminar el historial del equipo', 'Para reemplazar al usuario'], answer: 0 },
   ],
 };
 

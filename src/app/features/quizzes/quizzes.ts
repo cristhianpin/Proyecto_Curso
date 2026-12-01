@@ -20,8 +20,38 @@ export class Quizzes {
   protected readonly finished = signal(false);
 
   protected selectQuiz(quiz: CourseQuiz): void {
-    this.selectedQuiz.set(quiz);
+    this.selectedQuiz.set(this.shuffleQuizAnswers(quiz));
     this.restart();
+  }
+
+  protected replayQuiz(): void {
+    const quiz = this.selectedQuiz();
+    if (!quiz) return;
+    this.selectedQuiz.set(this.shuffleQuizAnswers(quiz));
+    this.restart();
+  }
+
+  private shuffleQuizAnswers(quiz: CourseQuiz): CourseQuiz {
+    return {
+      ...quiz,
+      questions: quiz.questions.map((question) => {
+        const shuffled = question.options.map((option, index) => ({
+          option,
+          isCorrect: index === question.answer,
+        }));
+
+        for (let index = shuffled.length - 1; index > 0; index--) {
+          const randomIndex = Math.floor(Math.random() * (index + 1));
+          [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
+        }
+
+        return {
+          question: question.question,
+          options: shuffled.map((item) => item.option),
+          answer: shuffled.findIndex((item) => item.isCorrect),
+        };
+      }),
+    };
   }
 
   protected back(): void {

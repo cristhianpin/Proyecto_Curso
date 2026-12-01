@@ -10,19 +10,38 @@ export const APLICACIONES_OFIMATICAS: Course = {
   level: 'Inicial',
   color: 'orange',
   icon: 'office',
-  description: 'Utiliza herramientas ofimáticas para crear documentos, hojas de cálculo y presentaciones.',
-  topics: ['Edición y formato de documentos', 'Fórmulas y tablas', 'Organización de datos', 'Diseño de presentaciones'],
-  objectives: ['Crear documentos con formato profesional', 'Organizar información en hojas de cálculo', 'Comunicar ideas mediante presentaciones'],
+  description: 'Utiliza aplicaciones locales y en línea para crear documentos, organizar datos, comunicar información y colaborar de forma eficiente.',
+  topics: [
+    'Procesamiento de texto y formatos profesionales',
+    'Hojas de cálculo, datos, fórmulas y gráficos',
+    'Presentaciones y comunicación visual',
+    'Bases de datos y almacenamiento de información',
+    'Correo electrónico y trabajo colaborativo',
+    'Aplicaciones en la nube y seguridad básica',
+  ],
+  objectives: [
+    'Crear y editar documentos con formatos, tablas y estilos adecuados.',
+    'Organizar datos y aplicar fórmulas básicas en hojas de cálculo.',
+    'Diseñar presentaciones claras para comunicar ideas.',
+    'Seleccionar aplicaciones locales o en línea según la necesidad del trabajo.',
+  ],
 };
 
 export const APLICACIONES_OFIMATICAS_QUIZ: CourseQuiz = {
   courseId: APLICACIONES_OFIMATICAS.id,
   title: APLICACIONES_OFIMATICAS.title,
-  description: 'Evalúa el uso de documentos, hojas de cálculo y presentaciones.',
+  description: 'Evalúa procesadores de texto, hojas de cálculo, presentaciones, colaboración y aplicaciones en la nube.',
   questions: [
-    { question: '¿Qué aplicación es más adecuada para organizar datos en filas y columnas?', options: ['Hoja de cálculo', 'Editor de imágenes', 'Reproductor multimedia', 'Navegador'], answer: 0 },
-    { question: '¿Qué herramienta permite aplicar el mismo formato a títulos de un documento?', options: ['Estilos', 'Papelera', 'Historial', 'Zoom'], answer: 0 },
-    { question: '¿Qué elemento se utiliza para explicar ideas visualmente en una presentación?', options: ['Diapositiva', 'Celda', 'Carpeta', 'Párrafo'], answer: 0 },
+    { question: '¿Qué aplicación se utiliza para redactar documentos escritos?', options: ['Procesador de texto', 'Hoja de cálculo', 'Monitor', 'Antivirus'], answer: 0 },
+    { question: '¿Qué aplicación permite organizar datos en filas y columnas?', options: ['Hoja de cálculo', 'Procesador de texto', 'Aplicación de correo', 'Editor de video'], answer: 0 },
+    { question: '¿Qué herramienta permite aplicar el mismo formato a varios títulos?', options: ['Estilos', 'Papelera', 'Zoom', 'Historial'], answer: 0 },
+    { question: '¿Qué elemento contiene el contenido visual de una presentación?', options: ['Diapositiva', 'Celda', 'Párrafo', 'Carpeta'], answer: 0 },
+    { question: '¿Qué símbolo suele iniciar una fórmula en una hoja de cálculo?', options: ['El signo igual (=)', 'El signo numeral (#)', 'El símbolo arroba (@)', 'El signo porcentaje (%)'], answer: 0 },
+    { question: '¿Qué aplicación permite trabajar documentos en línea y compartirlos?', options: ['Google Docs', 'MemTest86', 'HWMonitor', 'CrystalDiskInfo'], answer: 0 },
+    { question: '¿Qué ventaja ofrece el almacenamiento en la nube?', options: ['Acceder y compartir archivos desde diferentes dispositivos', 'Eliminar los archivos al cerrar la sesión', 'Evitar toda copia de seguridad', 'Utilizar archivos sin Internet de forma permanente'], answer: 0 },
+    { question: '¿Cuál es una ventaja de las aplicaciones ofimáticas locales?', options: ['Pueden utilizarse sin conexión después de estar instaladas', 'Siempre requieren Internet para abrir cualquier archivo', 'No permiten guardar información', 'Solo funcionan en teléfonos'], answer: 0 },
+    { question: '¿Qué aplicación sirve para crear una hoja de cálculo en línea?', options: ['Google Sheets', 'Google Maps', 'WordPad', 'Navegador'], answer: 0 },
+    { question: '¿Qué práctica ayuda a proteger documentos compartidos?', options: ['Configurar permisos y mantener contraseñas seguras', 'Compartir la contraseña con todos', 'Publicar archivos privados', 'Desactivar la autenticación'], answer: 0 },
   ],
 };
 
